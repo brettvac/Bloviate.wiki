@@ -4,7 +4,7 @@ The most similar version to this configuration is using [App Engine Bundled Serv
 ├── /src/
 │   ├── /main/
 │   │   ├── /java/
-│   │   │   └── /io/github/brettvac/bloviate/
+│   │   │   └── /io/github/brettvac/
 │   │   │       └── BloviateServlet.java      # Main servlet
 │   │   │       └── BloviateService.java      # Handles the business             
 │   │   │       └── CallbackHandlerServlet.java # Handles the one-time auth 
