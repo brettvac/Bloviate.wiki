@@ -4,7 +4,7 @@
 
 -Implemented pom.xml for the dependences. Appengine plugin included in the pom.xml 
 
--Added Blogger API library to Maven dependencies in pom.xml)
+-Added Blogger API library to Maven dependencies in pom.xml
 
 -Added AppEngine Plugin to Maven plugins in pom.xml
 
@@ -22,7 +22,8 @@
 
 -Fixed the cron.xml to point to the correct servlet
 
--Deleted configuration files blogger.properties and oauth.properties, as well as wordnik.properties since this library doesn’t work.
+-Deleted configuration files blogger.properties and oauth.properties, as well as wordnik.properties since this library doesn’t work. 
+-Removed the need for properties which were read from an external file, and instead handle the strings from the datastore.
 
 -Replaced APP_NAME (from the old blogger.properties file) and scopes (the URL from the old oauth.properties file) in appengine-web.xml with environment variables.
 
