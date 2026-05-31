@@ -30,3 +30,9 @@
 * Changed package name & directory structure to io.github.brettvac.bloviate
 
 * Moved the logic to authorize and initiate the callback to a Service class instead of it being located inside the “root” main servlet file (one* trick pony style).
+
+* Added Desired version of the Cloud SDK to prevent Maven auto-updating
+
+* Cleaned up the dependencies which were unneeded inside pom.xml
+
+* Added the business logic to authorize blogger posting to the service file (the method inside the class called PostToBloggerServlet which simply posts the content created inside the business logic)
