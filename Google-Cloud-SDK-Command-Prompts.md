@@ -1,4 +1,4 @@
-Before running, add %USERPROFILE%\AppData\Local\Google\ct4j-cloud-sdk\LATEST\google-cloud-sdk\bin to your path environment variable.
+Before running these commands, add `%LOCALAPPDATA%\Google\ct4j-cloud-sdk\539.0.0\google-cloud-sdk\bin` to your path environment variable.
 
 ---
 
