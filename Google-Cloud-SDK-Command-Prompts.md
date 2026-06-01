@@ -12,7 +12,7 @@ List projects
 
 Set project
 
-`gcloud set project bloviate-123456`
+`gcloud config set project bloviate-123456`
 
 Logout
 
