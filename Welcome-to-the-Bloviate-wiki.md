@@ -1,0 +1,1 @@
+Originally meant as a bot that post @ mentions to a Blogger with the intention of the post being synchronized to a Twitter account, this bot now posts content from Wordnik automatically to Blogger as a blog post.
