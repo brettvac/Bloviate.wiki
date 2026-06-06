@@ -1,3 +1,8 @@
+## Changes on 6 June 2026
+* Added cron.yaml and deleted cron.xml
+
+* Updated instructions for properly scheduling cron jobs in App Engine.
+
 ## Changes on 5 June 2026
 * Switched out.println to resp.getWriter().println inside the cron servlet
 
