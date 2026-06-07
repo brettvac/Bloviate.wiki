@@ -3,6 +3,8 @@
 
 * Updated instructions for properly scheduling cron jobs in App Engine.
 
+* Implemented proper logging at the correct level to show up in Appengine logs
+
 ## Changes on 5 June 2026
 * Switched out.println to resp.getWriter().println inside the cron servlet
 
